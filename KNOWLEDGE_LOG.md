@@ -1858,3 +1858,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-11-28
 
 **Fact of the day:** 80% of burglaries are committed by people aged 13-21.
+
+## 2026-11-28
+
+**Fact of the day:** The original story from "Tales of 1001 Arabian Nights" begins, "Aladdin was a little Chinese boy." 

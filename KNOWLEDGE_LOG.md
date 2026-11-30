@@ -1890,3 +1890,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-11-30
 
 **Fact of the day:** A bull can inseminate 300 cows from one single ejaculation.
+
+## 2026-11-30
+
+**Advice of the day:** Look people in the eye.

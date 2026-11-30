@@ -1882,3 +1882,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-11-29
 
 **Fact of the day:** Hannibal had only one eye after getting a disease while attacking Rome.
+
+## 2026-11-30
+
+**Fact of the day:** In 1980, a Las Vegas hospital suspended workers for betting on when patients would die.

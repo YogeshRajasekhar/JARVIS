@@ -1906,3 +1906,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-01
 
 **Advice of the day:** Don't give to others advice which you wouldn't follow.
+
+## 2026-12-01
+
+**Word of the day:** *fireballer* (noun) — A pitcher who throws very fast balls.

@@ -1894,3 +1894,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-11-30
 
 **Advice of the day:** Look people in the eye.
+
+## 2026-12-01
+
+**Fact of the day:** Americans on average eat 18 acres of pizza every day.

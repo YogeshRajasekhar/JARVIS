@@ -1898,3 +1898,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-01
 
 **Fact of the day:** Americans on average eat 18 acres of pizza every day.
+
+## 2026-12-01
+
+**Advice of the day:** When hugging, hug with both arms and apply reasonable, affectionate pressure.

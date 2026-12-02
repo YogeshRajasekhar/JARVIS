@@ -1918,3 +1918,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-02
 
 **Advice of the day:** Don't eat non-snow-coloured snow.
+
+## 2026-12-02
+
+**Fact of the day:** The most common street name in the U.S. is Second Street.

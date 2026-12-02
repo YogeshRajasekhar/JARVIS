@@ -1922,3 +1922,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-02
 
 **Fact of the day:** The most common street name in the U.S. is Second Street.
+
+## 2026-12-02
+
+**Fact of the day:** A 2" X 4" is really 1-1/2" by 3-1/2".

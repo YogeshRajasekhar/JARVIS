@@ -1910,3 +1910,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-01
 
 **Word of the day:** *fireballer* (noun) — A pitcher who throws very fast balls.
+
+## 2026-12-02
+
+**Word of the day:** *cranes* (noun) — Any bird of the family Gruidae, large birds with long legs and a long neck which is extended during flight.

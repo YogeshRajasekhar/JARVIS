@@ -1938,3 +1938,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-03
 
 **Advice of the day:** A common regret in life is wishing one hadn't worked so hard.
+
+## 2026-12-03
+
+**Advice of the day:** The hardest things to say are usually the most important.

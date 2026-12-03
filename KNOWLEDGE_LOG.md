@@ -1934,3 +1934,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-03
 
 **Fact of the day:** Andorra, a tiny country between France & Spain, has the longest average lifespan: 83.49 years.
+
+## 2026-12-03
+
+**Advice of the day:** A common regret in life is wishing one hadn't worked so hard.

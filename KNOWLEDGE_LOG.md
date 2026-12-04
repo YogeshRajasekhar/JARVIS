@@ -1946,3 +1946,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-04
 
 **Word of the day:** *dessertspoons* (noun) — An item of cutlery; a spoon, larger than a teaspoon and smaller than a tablespoon, used for eating dessert.
+
+## 2026-12-04
+
+**Advice of the day:** Never pay full price for a sofa at DFS.

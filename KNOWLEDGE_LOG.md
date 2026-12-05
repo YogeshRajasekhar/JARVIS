@@ -1978,3 +1978,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-05
 
 **Word of the day:** *mordent* (noun) — An ornament consisting of a single alternation between a given pitch and the one immediately below it.
+
+## 2026-12-05
+
+**Fact of the day:** Every time you lick a stamp you consume 1/10 of a calorie.

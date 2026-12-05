@@ -1962,3 +1962,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-04
 
 **Fact of the day:** More bullets were fired in `Starship Troopers` than any other movie ever made.
+
+## 2026-12-05
+
+**Advice of the day:** The best nights out are when people around you are simply having fun.

@@ -1986,3 +1986,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-06
 
 **Word of the day:** *authority* (noun) — The power to enforce rules or give orders.
+
+## 2026-12-06
+
+**Advice of the day:** Don't take it personally.

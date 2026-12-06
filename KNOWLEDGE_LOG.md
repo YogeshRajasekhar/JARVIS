@@ -1994,3 +1994,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-06
 
 **Advice of the day:** You can have too much of a good thing.
+
+## 2026-12-06
+
+**Fact of the day:** A pound of houseflies contains more protein than a pound of beef

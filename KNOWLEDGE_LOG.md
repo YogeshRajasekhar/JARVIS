@@ -1982,3 +1982,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-05
 
 **Fact of the day:** Every time you lick a stamp you consume 1/10 of a calorie.
+
+## 2026-12-06
+
+**Word of the day:** *authority* (noun) — The power to enforce rules or give orders.

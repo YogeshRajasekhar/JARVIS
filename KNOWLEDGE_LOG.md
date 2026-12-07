@@ -2006,3 +2006,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-07
 
 **Advice of the day:** Don't let the bastards grind you down.
+
+## 2026-12-07
+
+**Fact of the day:** The thyroid cartilage is more commonly known as the adams apple.

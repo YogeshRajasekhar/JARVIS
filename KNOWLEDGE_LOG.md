@@ -2022,3 +2022,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-08
 
 **Advice of the day:** Don't burn bridges.
+
+## 2026-12-08
+
+**Advice of the day:** Try going commando to an important meeting, NB: don't wear a skirt.

@@ -2014,3 +2014,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-07
 
 **Advice of the day:** If you don't ask, you don't get.
+
+## 2026-12-08
+
+**Advice of the day:** Sarcasm is the lowest form of wit. Employ correctly with apt timing.

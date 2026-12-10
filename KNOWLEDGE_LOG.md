@@ -2058,3 +2058,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-10
 
 **Word of the day:** *paramyxoviruses* (noun) — Any member of the Paramyxoviridae family of negative-sense single-stranded RNA viruses responsible for a number of human and animal diseases.
+
+## 2026-12-10
+
+**Fact of the day:** Cher's last name was "Sarkissian." She changed it because no one could pronounce it.

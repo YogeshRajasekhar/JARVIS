@@ -2078,3 +2078,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-11
 
 **Fact of the day:** Dolphins can look in different directions with each eye. They can sleep with one eye open.
+
+## 2026-12-11
+
+**Advice of the day:** You can have too much of a good thing.

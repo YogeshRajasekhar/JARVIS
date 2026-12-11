@@ -2070,3 +2070,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-10
 
 **Fact of the day:** Hedenophobic means fear of pleasure.
+
+## 2026-12-11
+
+**Word of the day:** *extricated* (verb) — To free, disengage, loosen, or untangle.

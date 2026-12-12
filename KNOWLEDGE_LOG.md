@@ -2090,3 +2090,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-11
 
 **Fact of the day:** Cats urine glows under a black light.
+
+## 2026-12-12
+
+**Fact of the day:** When a Hawaiian woman wears a flower over her left ear, it means that she is not available.

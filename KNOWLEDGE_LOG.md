@@ -2118,3 +2118,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-13
 
 **Advice of the day:** The number of vampires in the average home, is directly proportional to the amount of garlic bread in the fridge.
+
+## 2026-12-13
+
+**Fact of the day:** The fingerprints of koala bears are virtually indistinguishable from those of humans, so much so that they can be easily confused at a crime scene.

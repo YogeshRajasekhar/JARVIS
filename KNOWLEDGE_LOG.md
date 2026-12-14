@@ -2138,3 +2138,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-14
 
 **Advice of the day:** Step 1. Give a shit. Step 2. Don't be a dick. Step 3. Know when to let go.
+
+## 2026-12-14
+
+**Advice of the day:** One of the top five regrets people have is that they didn't stay in contact with friends.

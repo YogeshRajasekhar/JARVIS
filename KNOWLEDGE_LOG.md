@@ -2134,3 +2134,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-13
 
 **Fact of the day:** Every time you lick a stamp, you're consuming 1/10 of a calorie.
+
+## 2026-12-14
+
+**Advice of the day:** Step 1. Give a shit. Step 2. Don't be a dick. Step 3. Know when to let go.

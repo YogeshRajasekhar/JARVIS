@@ -2146,3 +2146,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-14
 
 **Word of the day:** *federate* (noun) — A member of a federation.
+
+## 2026-12-14
+
+**Advice of the day:** Life is short enough, don't race to the finish.

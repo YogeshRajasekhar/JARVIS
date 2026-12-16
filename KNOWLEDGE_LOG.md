@@ -2170,3 +2170,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-16
 
 **Fact of the day:** If you keep a goldfish in the dark room, it will eventually turn white.
+
+## 2026-12-16
+
+**Word of the day:** *professors* (noun) — The most senior rank for an academic at a university or similar institution, informally also known as "full professor." Abbreviated Prof.

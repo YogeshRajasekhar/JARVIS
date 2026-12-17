@@ -2206,3 +2206,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-17
 
 **Advice of the day:** The quieter you become, the more you can hear.
+
+## 2026-12-17
+
+**Word of the day:** *plagal* (adjective) — Designating a mode lying a perfect fourth below the authentic form.

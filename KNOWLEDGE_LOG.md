@@ -2246,3 +2246,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-19
 
 **Advice of the day:** True happiness always resides in the quest.
+
+## 2026-12-19
+
+**Word of the day:** *videotape* (noun) — Magnetic tape used to record both video images and sound for subsequent playback or broadcasting

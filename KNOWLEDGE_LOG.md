@@ -2278,3 +2278,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-20
 
 **Word of the day:** *earplugs* (noun) — A piece of protective gear meant to be inserted in the ear canal to protect the wearer's hearing from loud noises or the intrusion of water.
+
+## 2026-12-20
+
+**Fact of the day:** What is called a "French kiss" in the English speaking world is known as an "English kiss" in France.

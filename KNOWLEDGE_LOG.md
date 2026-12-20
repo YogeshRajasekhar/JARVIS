@@ -2270,3 +2270,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-20
 
 **Fact of the day:** Each of us generates about 3.5 pounds of rubbish a day, most of it paper.
+
+## 2026-12-20
+
+**Advice of the day:** Don't wear clean trousers when walking your dog in the park.

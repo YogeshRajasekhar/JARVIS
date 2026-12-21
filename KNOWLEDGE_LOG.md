@@ -2286,3 +2286,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-21
 
 **Advice of the day:** State the problem in words as clearly as possible.
+
+## 2026-12-21
+
+**Fact of the day:** The angel falls in Venezuela are nearly 20 times taller than Niagara Falls.

@@ -2302,3 +2302,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-21
 
 **Advice of the day:** Play is the true mother of invention.
+
+## 2026-12-22
+
+**Advice of the day:** Once in a while, eat some sweets you used to enjoy when you were younger.

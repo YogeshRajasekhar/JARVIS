@@ -2318,3 +2318,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-22
 
 **Fact of the day:** Larry Lewis ran the 100-yard dash in 17.8 seconds in 1969, thereby setting a new world`s record for runners in the 100-years-or-older class. He was 101.
+
+## 2026-12-22
+
+**Word of the day:** *unthrone* (verb) — To dethrone.

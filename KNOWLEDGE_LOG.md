@@ -2322,3 +2322,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-22
 
 **Word of the day:** *unthrone* (verb) — To dethrone.
+
+## 2026-12-23
+
+**Word of the day:** *vatted* (verb) — To put into a vat.

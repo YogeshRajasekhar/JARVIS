@@ -2326,3 +2326,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-23
 
 **Word of the day:** *vatted* (verb) — To put into a vat.
+
+## 2026-12-23
+
+**Fact of the day:** More people are afraid of open spaces (kenophobia) than of tight spaces (claustrophobia).

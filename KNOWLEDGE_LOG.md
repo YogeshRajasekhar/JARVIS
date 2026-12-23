@@ -2338,3 +2338,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-23
 
 **Word of the day:** *raphe* (noun) — A ridge or seam on an organ, bodily tissue, or other structure, especially at the join between two halves or sections.
+
+## 2026-12-23
+
+**Advice of the day:** A common regret in life is wishing one hadn't worked so hard.

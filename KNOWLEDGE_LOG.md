@@ -2358,3 +2358,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-24
 
 **Word of the day:** *scorning* (verb) — To feel or display contempt or disdain for something or somebody; to despise.
+
+## 2026-12-24
+
+**Advice of the day:** Don't judge a book by its cover, unless it has a synopsis on the back.

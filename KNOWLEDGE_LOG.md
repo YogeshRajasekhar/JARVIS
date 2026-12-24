@@ -2350,3 +2350,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-24
 
 **Advice of the day:** Winter is coming.
+
+## 2026-12-24
+
+**Fact of the day:** In eighteenth-century English gambling dens, there was an employee whose only job was to swallow the dice if there was a police raid.

@@ -2346,3 +2346,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-24
 
 **Advice of the day:** Once in a while, eat some sweets you used to enjoy when you were younger.
+
+## 2026-12-24
+
+**Advice of the day:** Winter is coming.

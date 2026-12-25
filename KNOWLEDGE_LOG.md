@@ -2378,3 +2378,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-25
 
 **Fact of the day:** California has issued 6 drivers licenses to people named "Jesus Christ."
+
+## 2026-12-25
+
+**Fact of the day:** The number "four" is considered unlucky in Japan because it is pronounced the same as "death".

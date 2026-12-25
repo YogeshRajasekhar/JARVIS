@@ -2362,3 +2362,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-24
 
 **Advice of the day:** Don't judge a book by its cover, unless it has a synopsis on the back.
+
+## 2026-12-25
+
+**Advice of the day:** If you think your headphones are dying, check the socket for fluff with a straightened paperclip.

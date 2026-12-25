@@ -2366,3 +2366,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-25
 
 **Advice of the day:** If you think your headphones are dying, check the socket for fluff with a straightened paperclip.
+
+## 2026-12-25
+
+**Advice of the day:** The higher up you are in a company, the more likely it is that your boss is a psychopath.

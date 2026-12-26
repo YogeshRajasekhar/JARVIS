@@ -2398,3 +2398,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-26
 
 **Fact of the day:** Annual growth of WWW traffic is 314,000%
+
+## 2026-12-26
+
+**Advice of the day:** Look people in the eye.

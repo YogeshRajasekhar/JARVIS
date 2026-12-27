@@ -2402,3 +2402,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-26
 
 **Advice of the day:** Look people in the eye.
+
+## 2026-12-27
+
+**Advice of the day:** If you can't do anything about it, there's no point in worrying about it.

@@ -2422,3 +2422,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-27
 
 **Fact of the day:** The "save" icon on Microsoft Word shows a floppy disk with the shutter on backwards.
+
+## 2026-12-28
+
+**Fact of the day:** The longest recorded flight of a chicken is thirteen seconds.

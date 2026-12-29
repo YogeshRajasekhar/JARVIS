@@ -2438,3 +2438,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-28
 
 **Advice of the day:** Respect other people's opinions, even when they differ from your own.
+
+## 2026-12-29
+
+**Fact of the day:** Switzerland is the only country with a square flag.

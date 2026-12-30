@@ -2470,3 +2470,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-30
 
 **Fact of the day:** The human brain uses the same amount of energy as a 10-watt light bulb
+
+## 2026-12-30
+
+**Word of the day:** *casket* (noun) — A little box, e.g. for jewellery.

@@ -2482,3 +2482,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-30
 
 **Advice of the day:** Try using an old idea.
+
+## 2026-12-31
+
+**Advice of the day:** Put a piece of kitchen roll in with your bag of leaves to make them last longer.

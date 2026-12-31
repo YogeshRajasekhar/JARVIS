@@ -2498,3 +2498,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2026-12-31
 
 **Advice of the day:** Don't judge a book by its cover, unless it has a synopsis on the back.
+
+## 2026-12-31
+
+**Advice of the day:** If you don't ask, you don't get.

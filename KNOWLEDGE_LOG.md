@@ -2518,3 +2518,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2027-01-01
 
 **Advice of the day:** Always the burrito.
+
+## 2027-01-01
+
+**Advice of the day:** What's stopping you?

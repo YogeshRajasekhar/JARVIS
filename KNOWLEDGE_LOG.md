@@ -2522,3 +2522,7 @@ A running log of daily facts, quotes, and words, auto-posted by GitHub Actions.
 ## 2027-01-01
 
 **Advice of the day:** What's stopping you?
+
+## 2027-01-02
+
+**Advice of the day:** The person who never made a mistake never made anything.
